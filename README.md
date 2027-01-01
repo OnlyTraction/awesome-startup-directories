@@ -15,6 +15,7 @@ If you find this useful, a ⭐ helps others discover it.
 - **[F6S](https://f6s.com)** _(DR 82, 1.2M traffic)_ — Startup platform for funding and deals
 - **[Turbo0](https://turbo0.com)** _(DR 79)_ — AI tools directory
 - **[BetaList](https://betalist.com)** _(DR 77, 520K traffic)_ — Indie product directory
+- **[AffiliList](https://www.affililist.com/submit)** - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - **[PeerPush](https://peerpush.net)** _(DR 72)_ — Product discovery platform for AI and people
 - **[TinyLaunch](https://tinylaunch.com)** _(DR 72)_ — Tiny startup launch directory
 - **[StartupStash](https://startupstash.com)** _(DR 65)_ — Startup directory
