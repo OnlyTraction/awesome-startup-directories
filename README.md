@@ -62,6 +62,7 @@ If you find this useful, a ⭐ helps others discover it.
 - **[StartupEurope](https://startupeurope.net)** — European startup directory
 - **[Built In Chicago](https://www.builtinchicago.org)** — Chicago tech company directory
 - **[aat.ee](https://aat.ee)** — Startup discovery platform
+- **[SponsorRadar](https://www.sponsorradar.io)** — Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking
 
 ## 💰 Deal & Promo Platforms
 
